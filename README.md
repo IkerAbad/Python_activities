@@ -11,7 +11,7 @@ Ejercicios de Python entregados en el ciclo de DAM (abril de 2023). Cada carpeta
 - `6.5` ficheros: lectura y escritura de texto.
 - `6.6` módulos.
 
-Todos los scripts pasan la comprobación de sintaxis de Python 3. No he ejecutado cada ejercicio con entradas de usuario, así que no garantizo que todos den el resultado que pide el enunciado.
+Todos los scripts pasan la comprobación de sintaxis de Python 3. Los ejercicios no tienen pruebas automáticas.
 
 ## Cómo probarlo
 
@@ -40,7 +40,7 @@ Python exercises handed in during my DAM vocational course (April 2023). Each fo
 - `6.5` files: reading and writing text.
 - `6.6` modules.
 
-Every script passes Python 3's syntax check. I have not run each exercise with user input, so I cannot promise they all give what the statement asks for.
+Every script passes Python 3's syntax check. The exercises have no automated tests.
 
 ## Trying it
 
